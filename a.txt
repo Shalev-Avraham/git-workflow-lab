@@ -1,3 +1,3 @@
 adding new line
 different txt from github
-now from Branch3
+different from Branch3 from github
